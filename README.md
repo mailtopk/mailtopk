@@ -15,6 +15,7 @@ Most of the projects here are experiments and small implementations built while 
 * Computer vision & video understanding
 * Video action recognition/models
 * Multimodal AI
+* Physical-AI, Nvidia isaac-sim
 * NVIDIA GPU technologies, GStreamer & DeepStream
 * Real-time AI inference and deployment
 
