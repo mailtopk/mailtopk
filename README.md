@@ -24,3 +24,6 @@ Most of the projects here are experiments and small implementations built while 
 ## Get in Touch:
 - 📫 How to reach me: https://www.linkedin.com/in/ppooboni
   
+## Post
+- 📟 ESP32-S3, a low-cost microcontroller - https://lnkd.in/p/g6WCRx5r
+- 🎥 Real-time AI video analytics - https://lnkd.in/p/gjjUgJtd
